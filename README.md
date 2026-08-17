@@ -120,6 +120,12 @@
 - **(AIFS)** _AIFS -- ECMWF's data-driven forecasting system_ ```arXiv 2024```     
 [[Paper](https://arxiv.org/abs/2406.01465)] [[Code]()]
 
+- **(AIFS-COMPO)** _AIFS-COMPO: A Global Data-Driven Atmospheric Composition Forecasting System_ ```arXiv 2026```     
+[[Paper](https://arxiv.org/abs/2604.03300)] [[Code]()]
+
+- **(AIFS-SUBS)** _AIFS-SUBS: Extending Data-Driven Forecasting to Sub-Seasonal Timescales_ ```arXiv 2026```     
+[[Paper](https://arxiv.org/abs/2607.05100)] [[Code]()]
+
 - **(GraphDOP)** _GraphDOP: Towards skilful data-driven medium-range weather forecasts learnt and initialised directly from observations_ ```arXiv 2024```     
 [[Paper](https://www.arxiv.org/abs/2412.15687)] [[Code]()]
 
@@ -188,6 +194,9 @@
 
 - **(Samudra)** _Samudra: An AI Global Ocean Emulator for Climate_ ```Geophysical Reseach Letters 2025```     
 [[Paper](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2024GL114318)] [[Code](https://github.com/m2lines/Samudra)]
+
+- **(Samudra 2)** _Samudra 2: Scaling Ocean Emulators across Resolutions_ ```arXiv 2026```     
+[[Paper](https://arxiv.org/abs/2606.02610)] [[Code]()]
 
 - **(MetNet)** _MetNet: A Neural Weather Model for Precipitation Forecasting_ ```arXiv 2020```     
 [[Paper](https://arxiv.org/abs/2003.12140)] [[Code](https://drive.google.com/drive/folders/1X4ggyAdvkGcLGYaKUvygb0aCIZCBoVuW)]
@@ -310,6 +319,9 @@
 - **(Prithvi WxC)** _Prithvi WxC: Foundation Model for Weather and Climate_ ```arXiv 2024```     
 [[Paper](https://arxiv.org/abs/2409.13598)] [[Code](https://github.com/NASA-IMPACT/Prithvi-WxC)]
 
+- **(Prithvi-Precip)** _Prithvi-Precip: Integrating Satellite Observations into an Atmospheric AI Foundation Model for Precipitation Forecasting_ ```arXiv 2026```     
+[[Paper](https://arxiv.org/abs/2608.03959)] [[Code]()]
+
 - **(AtmosArena)** _AtmosArena: Benchmarking Foundation Models for Atmospheric Sciences_ ```NeurIPS 2024 Workshop FM4Science```     
 [[Paper](https://openreview.net/forum?id=cUucUH9y0s)] [[Code](https://github.com/tung-nd/atmos-arena?tab=readme-ov-file)]
 
@@ -337,7 +349,8 @@
 - **(DLESyM)** _Long-Range Distillation: Distilling 10,000 Years of Simulated Climate into Long Timestep AI Weather Models_ ```arXiv 2025```     
 [[Paper](https://arxiv.org/pdf/2512.22814)] [[Code]()]
 
-
+- **(DLESyM-Ocean)** _DLESyM-Ocean: A Deep Learning Probabilistic Global Model for Simulating Present-Day Upper Ocean and Sea Ice_ ```arXiv 2026```   
+[[Paper](https://arxiv.org/abs/2608.11545)] [[Code]()]
 
 <!-------------------------------------- Agentic Models for Climate & Weather  --------------------------------------> 
 <h2 id="agentic-model">👉👉 Agentic Models</h2>
